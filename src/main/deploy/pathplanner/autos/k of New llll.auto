@@ -1,0 +1,121 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "first"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "firstaim"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 0.2
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 0.002
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "second"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "gaydead"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 0.4
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "2go"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "secondaim"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 0.2
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 0.002
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "l3"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "gaydead"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 0.4
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "third"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "3aim"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 0.2
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 0.002
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": null,
+  "choreoAuto": false
+}

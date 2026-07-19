@@ -1,0 +1,175 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "first"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "firstaim"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 0.2
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "elevatorl2"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "shooterputl2"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 0.002
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "elevatorl0"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "second"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "gaydead"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 0.5
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "2go"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "secondaim"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 0.2
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "elevatorl3"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "shooterput"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 0.01
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "elevatorl0"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "l3"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "gaydead"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 0.5
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "third"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "3aim"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 0.2
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "elevatorl3"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "shooterput"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 0.002
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "elevatorl0"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": null,
+  "choreoAuto": false
+}
